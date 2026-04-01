@@ -9,7 +9,7 @@
     <!-- FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
     
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
@@ -17,18 +17,19 @@
     <!-- FONT AWESOME -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
-<body class="professional-theme">
+<body class="dark-workspace-theme">
 
     <!-- NAVBAR -->
     <header id="header">
-        <nav class="container">
+        <nav class="container nav-glass">
             <div class="logo">G.CHANDAN</div>
             <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#expertise">Expertise</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="btn-primary">Get in Touch</a></li>
+                <li><a href="#home">Workspace</a></li>
+                <li><a href="#data-analyst">DA Board</a></li>
+                <li><a href="#business-analyst">BA Hub</a></li>
+                <li><a href="#tester-board">QA Env</a></li>
+                <li><a href="#customer-success">CS Panel</a></li>
+                <li><a href="#projects" class="btn-primary">Projects</a></li>
             </ul>
             <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
         </nav>
@@ -36,210 +37,441 @@
 
     <main>
         <!-- HERO SECTION -->
-        <section id="home" class="hero">
+        <section id="home" class="dynamic-hero">
+            <div class="hero-bg-blur" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="hero-overlay"></div>
             <div class="container hero-content">
                 <div class="hero-text animate-up">
-                    <span class="badge">Multi-Disciplinary Professional</span>
-                    <h1>Bridging Strategy, Quality, and <span class="highlight">Data Insights</span></h1>
-                    <p class="hero-desc">Specializing in Business Analysis, QA Testing, Data Analysis, and Customer Success.</p>
-                    <div class="hero-tech-stack">
-                        <span><i class="fab fa-python"></i> Python</span>
-                        <span><i class="fas fa-database"></i> MySQL</span>
-                        <span><i class="fas fa-briefcase"></i> Business Analysis</span>
-                        <span><i class="fas fa-vial"></i> QA Testing</span>
-                        <span><i class="fas fa-chart-bar"></i> Data Analysis</span>
-                        <span><i class="fas fa-headset"></i> Customer Success</span>
-                    </div>
+                    <div class="status-badge"><span class="pulse-dot"></span> System Online</div>
+                    <h1 class="glitch-title">Gunturu Chandan</h1>
+                    <h2 class="role-titles">Data Analyst <span class="divider">|</span> Business Analyst <span class="divider">|</span> Manual Tester <span class="divider">|</span> Customer Success</h2>
+                    <p class="hero-desc">From Requirements to Insights — Delivering Quality, Data, and Client Success</p>
                     <div class="hero-actions">
-                        <a href="#projects" class="btn-primary">View Portfolio</a>
-                        <a href="resume.pdf" class="btn-secondary" download><i class="fas fa-download"></i> Download Resume</a>
+                        <a href="#data-analyst" class="btn-primary">Explore Workspace</a>
+                        <a href="#projects" class="btn-secondary">View Projects</a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- EXPERTISE PILLARS -->
-        <section id="expertise" class="section">
+        <!-- DATA ANALYST SECTION (Dashboard) -->
+        <section id="data-analyst" class="workspace-section">
+            <div class="bg-blur role-bg-da" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="container">
+                <div class="section-badge">Data Analyst Environment</div>
+                
+                <div class="dashboard-panel glass-panel reveal">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-chart-pie"></i> Executive Data Dashboard</h3>
+                        <div class="panel-controls">
+                            <select class="glass-select">
+                                <option>Dataset: Sales 2025</option>
+                                <option>Dataset: Customer Retention</option>
+                                <option>Dataset: Operations Log</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="kpi-grid">
+                        <div class="kpi-card interactive">
+                            <h4>Datasets Cleaned</h4>
+                            <div class="kpi-value">45+</div>
+                            <div class="trend positive"><i class="fas fa-arrow-up"></i> 12% via Pandas</div>
+                        </div>
+                        <div class="kpi-card interactive">
+                            <h4>Queries Optimized</h4>
+                            <div class="kpi-value">120+</div>
+                            <div class="trend positive"><i class="fas fa-arrow-up"></i> 30% execution time</div>
+                        </div>
+                        <div class="kpi-card interactive">
+                            <h4>Insights Delivered</h4>
+                            <div class="kpi-value">250+</div>
+                            <div class="trend neutral"><i class="fas fa-minus"></i> Core Reports</div>
+                        </div>
+                    </div>
+
+                    <div class="chart-container interactive-hover">
+                        <h4>Monthly Revenue vs Operations Data</h4>
+                        <div class="css-chart bar-chart">
+                            <div class="bar-group" data-value="40"><div class="bar var-a"></div><div class="bar var-b"></div><span class="tooltip">Jan: 40%</span></div>
+                            <div class="bar-group" data-value="65"><div class="bar var-a"></div><div class="bar var-b"></div><span class="tooltip">Feb: 65%</span></div>
+                            <div class="bar-group" data-value="85"><div class="bar var-a"></div><div class="bar var-b"></div><span class="tooltip">Mar: 85%</span></div>
+                            <div class="bar-group" data-value="55"><div class="bar var-a"></div><div class="bar var-b"></div><span class="tooltip">Apr: 55%</span></div>
+                            <div class="bar-group" data-value="95"><div class="bar var-a"></div><div class="bar var-b"></div><span class="tooltip">May: 95%</span></div>
+                        </div>
+                    </div>
+
+                    <div class="panel-footer">
+                        <span><i class="fab fa-python"></i> Python (Pandas/NumPy) | Excel | PowerBI | MySQL</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- BUSINESS ANALYST SECTION (Client Workspace) -->
+        <section id="business-analyst" class="workspace-section">
+            <div class="bg-blur role-bg-ba" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="container">
+                <div class="section-badge">Business Analyst Hub</div>
+                
+                <div class="dashboard-panel glass-panel reveal">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-project-diagram"></i> Requirements & Strategy Workspace</h3>
+                    </div>
+
+                    <div class="ba-workspace-grid">
+                        <!-- Sidebar list -->
+                        <div class="ba-tabs">
+                            <button class="tab-btn active" data-target="req-gather"><i class="fas fa-comments"></i> Requirement Gathering</button>
+                            <button class="tab-btn" data-target="req-plan"><i class="fas fa-sitemap"></i> Translating Needs</button>
+                            <button class="tab-btn" data-target="req-delivery"><i class="fas fa-file-signature"></i> BRD/FRD Delivery</button>
+                        </div>
+                        
+                        <!-- Main Content Area -->
+                        <div class="ba-content-area glass-subpanel">
+                            <!-- Discovery Tab -->
+                            <div id="req-gather" class="ba-tab-pane active fade-in">
+                                <h4>Stakeholder Discovery</h4>
+                                <ul class="req-list">
+                                    <li class="req-item interactive">
+                                        <div class="req-header">
+                                            <span class="us-tag">US-101</span> <strong>User login via SSO</strong>
+                                        </div>
+                                        <p class="req-desc hidden-details">As a corporate user, I want to log in using Okta SSO so that I do not need separate credentials.</p>
+                                        <div class="stakeholder-comment tooltip-host">
+                                            <i class="fas fa-comment-dots"></i> Client: Needs to support SAML 2.0
+                                        </div>
+                                    </li>
+                                    <li class="req-item interactive">
+                                        <div class="req-header">
+                                            <span class="us-tag">US-102</span> <strong>Real-time widget update</strong>
+                                        </div>
+                                        <p class="req-desc hidden-details">As an admin, dashboard widgets should refresh every 30 seconds without manual reload.</p>
+                                        <div class="stakeholder-comment tooltip-host">
+                                            <i class="fas fa-comment-dots"></i> Dev: Is WebSocket acceptable?
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <!-- Planning Tab -->
+                            <div id="req-plan" class="ba-tab-pane fade-in hidden">
+                                <h4>Architecting Solutions</h4>
+                                <div class="flow-diagram">
+                                    <div class="flow-node">Business Need</div>
+                                    <i class="fas fa-arrow-right flow-arrow"></i>
+                                    <div class="flow-node">Gap Analysis</div>
+                                    <i class="fas fa-arrow-right flow-arrow"></i>
+                                    <div class="flow-node">Feature Mapping</div>
+                                    <i class="fas fa-arrow-right flow-arrow"></i>
+                                    <div class="flow-node highlight">Functional Solution</div>
+                                </div>
+                            </div>
+
+                            <!-- Delivery Tab -->
+                            <div id="req-delivery" class="ba-tab-pane fade-in hidden">
+                                <h4>Documentation & Delivery</h4>
+                                <div class="doc-cards">
+                                    <div class="doc-card interactive">
+                                        <i class="fas fa-file-word"></i>
+                                        <div class="doc-info">
+                                            <strong>FRD_v2.0.docx</strong>
+                                            <span>Approved by Stakeholder</span>
+                                        </div>
+                                    </div>
+                                    <div class="doc-card interactive">
+                                        <i class="fas fa-file-excel"></i>
+                                        <div class="doc-info">
+                                            <strong>RTM_Matrix.xlsx</strong>
+                                            <span>100% Coverage</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MANUAL TESTER SECTION (Testing Dashboard) -->
+        <section id="tester-board" class="workspace-section">
+            <div class="bg-blur role-bg-qa" style="background-image: url('https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="container">
+                <div class="section-badge">Quality Assurance Dashboard</div>
+                
+                <div class="dashboard-panel glass-panel reveal">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-bug"></i> Test Execution Matrix</h3>
+                        <div class="toggle-switch">
+                            <span>Show Failed Only</span>
+                            <label class="switch">
+                              <input type="checkbox" id="qa-fail-toggle">
+                              <span class="slider round"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="qa-grid">
+                        <div class="test-coverage">
+                            <h4>Test Execution Progress</h4>
+                            <div class="progress-bar-container">
+                                <div class="progress-fill" style="width: 85%;">85%</div>
+                            </div>
+                            <div class="qa-stats">
+                                <span><strong class="counter" data-target="450">0</strong> Executed</span>
+                                <span><strong class="counter" data-target="382">0</strong> Passed</span>
+                                <span><strong class="counter" data-target="24">0</strong> Bugs Found</span>
+                            </div>
+                        </div>
+
+                        <div class="test-cases-table glass-subpanel">
+                            <table class="qa-table">
+                                <thead>
+                                    <tr>
+                                        <th>TC ID</th>
+                                        <th>Module</th>
+                                        <th>Status</th>
+                                        <th>Severity</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr class="tc-row pass interactive tooltip-host" data-status="pass">
+                                        <td>TC-001</td>
+                                        <td>Auth Login</td>
+                                        <td><span class="badge badge-pass">PASS</span></td>
+                                        <td>-</td>
+                                        <div class="tooltip">Expected: Redirect to dashboard. Actual: Redirected.</div>
+                                    </tr>
+                                    <tr class="tc-row fail interactive tooltip-host" data-status="fail">
+                                        <td>TC-002</td>
+                                        <td>Checkout</td>
+                                        <td><span class="badge badge-fail">FAIL</span></td>
+                                        <td><span class="sev-high">HIGH</span></td>
+                                        <div class="tooltip">Expected: Calculate tax. Actual: Tax is zero.</div>
+                                    </tr>
+                                    <tr class="tc-row pass interactive tooltip-host" data-status="pass">
+                                        <td>TC-003</td>
+                                        <td>Profile API</td>
+                                        <td><span class="badge badge-pass">PASS</span></td>
+                                        <td>-</td>
+                                        <div class="tooltip">Expected: Status 200. Actual: 200 OK.</div>
+                                    </tr>
+                                    <tr class="tc-row fail interactive tooltip-host" data-status="fail">
+                                        <td>TC-004</td>
+                                        <td>Data Export</td>
+                                        <td><span class="badge badge-fail">FAIL</span></td>
+                                        <td><span class="sev-med">MEDIUM</span></td>
+                                        <div class="tooltip">Expected: CSV format. Actual: Encoded incorrectly.</div>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CUSTOMER SUCCESS SECTION (Client Panel) -->
+        <section id="customer-success" class="workspace-section">
+            <div class="bg-blur role-bg-cs" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32b7?q=80&w=2070&auto=format&fit=crop');"></div>
+            <div class="container">
+                <div class="section-badge">Client Relationship Management</div>
+                
+                <div class="dashboard-panel glass-panel reveal">
+                    <div class="panel-header">
+                        <h3><i class="fas fa-handshake"></i> Customer Success Operations</h3>
+                    </div>
+
+                    <div class="cs-workspace grid-2-col">
+                        <div class="ticket-queue glass-subpanel">
+                            <h4>Active Client Portfolios</h4>
+                            <div class="client-cards">
+                                <div class="client-card interactive">
+                                    <div class="client-header">
+                                        <strong>Acme Corp</strong> <span class="status-indicator online"></span>
+                                    </div>
+                                    <p class="cs-note">Onboarding phase complete. High adoption rate.</p>
+                                    <div class="health-score">Health: 92/100</div>
+                                </div>
+                                <div class="client-card interactive focus-issue">
+                                    <div class="client-header">
+                                        <strong>Global Logistics</strong> <span class="status-indicator busy"></span>
+                                    </div>
+                                    <p class="cs-note">Pending support issue regarding API limits.</p>
+                                    <div class="health-score alert">Health: 65/100</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="resolution-timeline glass-subpanel">
+                            <h4>Issue Lifecycle Tracking</h4>
+                            <div class="cs-timeline">
+                                <div class="timeline-step done">
+                                    <div class="step-icon"><i class="fas fa-check"></i></div>
+                                    <div class="step-info">Ticket Logged (Severity: High)</div>
+                                </div>
+                                <div class="timeline-step done">
+                                    <div class="step-icon"><i class="fas fa-cog"></i></div>
+                                    <div class="step-info">Product Team Synced</div>
+                                </div>
+                                <div class="timeline-step active">
+                                    <div class="step-icon"><i class="fas fa-spinner fa-spin"></i></div>
+                                    <div class="step-info">Client Communication Ongoing</div>
+                                </div>
+                                <div class="timeline-step pending">
+                                    <div class="step-icon"><i class="fas fa-flag-checkered"></i></div>
+                                    <div class="step-info">Resolution & Adoption</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS INTEGRATION -->
+        <section id="projects" class="workspace-section">
+            <div class="bg-blur" style="background-image: linear-gradient(to bottom, var(--bg-dark), #0f172a);"></div>
             <div class="container">
                 <div class="section-header center">
-                    <h2>Core Specializations</h2>
-                    <p>Driving impact across the entire project lifecycle, from initial client contact to data-driven insights.</p>
+                    <h2 class="glitch-title">Live Integrations</h2>
+                    <p>Where diverse skills converge to drive project success</p>
                 </div>
-                <div class="expertise-grid">
-                    <!-- Business Analyst -->
-                    <div class="expertise-card reveal" style="background-image: url('ba_viz.png');">
-                        <div class="card-content">
-                            <h3>Business Analyst</h3>
-                            <p class="role-focus">Client & Strategy Bridge</p>
-                            <p><strong>Primary Mission:</strong> Dealing with high-level clients to bridge the gap between raw intent and actionable technical requirements. Managing stakeholders throughout the project lifecycle.</p>
-                        </div>
-                    </div>
-                    <!-- Manual Tester -->
-                    <div class="expertise-card reveal" style="background-image: url('qa_viz.png');">
-                        <div class="card-content">
-                            <h3>Manual Tester</h3>
-                            <p class="role-focus">Quality Guardian</p>
-                            <p><strong>Primary Mission:</strong> Finding critical bugs and performance errors before release. Ensuring flawless delivery by hunting edge cases and certifying system stability.</p>
-                        </div>
-                    </div>
-                    <!-- Customer Success -->
-                    <div class="expertise-card reveal" style="background-image: url('csa_viz.png');">
-                        <div class="card-content">
-                            <h3>Customer Success</h3>
-                            <p class="role-focus">Client Advocate</p>
-                            <p><strong>Primary Mission:</strong> Proactively helping and empowering clients to ensure platform success. Resolving friction points and driving long-term adoption.</p>
-                        </div>
-                    </div>
-                    <!-- Data Analyst -->
-                    <div class="expertise-card reveal" style="background-image: url('da_viz.png');">
-                        <div class="card-content">
-                            <h3>Data Analyst</h3>
-                            <p class="role-focus">Insights Explorer</p>
-                            <p><strong>Primary Mission:</strong> Dealing with complex, raw datasets using <strong>Python</strong> and <strong>MySQL</strong>. Transforming messy data into clean, strategic visualizations and actionable intelligence.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- EXPERIENCE TIMELINE -->
-        <section id="experience" class="section section-alt">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Professional Journey</h2>
-                </div>
-                <div class="timeline">
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">Oct 2025 – Present</div>
-                        <div class="timeline-content">
-                            <h3>Data Analyst</h3>
-                            <h4>OTSI (Object Technology Solutions India Pvt. Ltd)</h4>
-                            <p>Mastering exploratory data analysis and data cleaning on complex datasets. Applying <strong>Python (Pandas/NumPy)</strong> and <strong>MySQL</strong> to deliver statistical insights and optimized queries.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">Nov 2023 – Oct 2025</div>
-                        <div class="timeline-content">
-                            <h3>Customer Success Associate</h3>
-                            <h4>Sweya Information Technologies</h4>
-                            <p>Proactively maintaining client relationships, acting as a primary advocate, and ensuring platform satisfaction through quick resolution of issues.</p>
-                        </div>
-                    </div>
-                    <div class="timeline-item reveal">
-                        <div class="timeline-date">Previously</div>
-                        <div class="timeline-content">
-                            <h3>Business Analyst & Manual Tester</h3>
-                            <h4>Sweya Information Technologies</h4>
-                            <p>Managed project plans, stakeholder collaboration, and full-cycle manual testing for enterprise applications.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- PROJECTS GRID -->
-        <section id="projects" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <h2>Key Projects</h2>
-                </div>
+                
                 <div class="project-grid">
-                    <div class="project-card reveal">
-                        <div class="project-img">
-                            <img src="vizag_port.png" alt="Vizag Port Project">
+                    <div class="project-matrix-card glass-panel interactive reveal">
+                        <div class="proj-img">
+                            <img src="vizag_port.png" alt="Vizag Port Project" onerror="this.src='https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=2070&auto=format&fit=crop'">
                         </div>
-                        <div class="project-info">
+                        <div class="proj-content">
                             <h3>Visakhapatnam Port Authority</h3>
-                            <p>CMS & Admin System overhaul with comprehensive manual testing and business documentation.</p>
-                            <span class="project-tag">BA & QA</span>
+                            <div class="role-tags">
+                                <span class="r-tag r-ba">BA</span>
+                                <span class="r-tag r-qa">QA</span>
+                            </div>
+                            <p><strong>Problem:</strong> Fragmented CMS & Admin Systems.<br>
+                            <strong>Solution:</strong> Complete overhaul with detailed business docs and rigorous regression testing.</p>
                         </div>
                     </div>
-                    <div class="project-card reveal">
-                        <div class="project-img">
-                            <img src="medical_tracking.png" alt="Sodexo Mira IOT">
+
+                    <div class="project-matrix-card glass-panel interactive reveal">
+                        <div class="proj-img">
+                            <img src="medical_tracking.png" alt="Sodexo Mira Dashboard" onerror="this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop'">
                         </div>
-                        <div class="project-info">
-                            <h3>Sodexo Mira IOT</h3>
-                            <p>IoT-based real-time dashboard management and scrum leadership for Sodaexo Mira.</p>
-                            <span class="project-tag">Scrum Master</span>
+                        <div class="proj-content">
+                            <h3>Sodexo Mira IOT Dashboard</h3>
+                            <div class="role-tags">
+                                <span class="r-tag r-master">Scrum Master</span>
+                                <span class="r-tag r-da">Data Insight</span>
+                            </div>
+                            <p><strong>Problem:</strong> Lack of real-time monitoring.<br>
+                            <strong>Solution:</strong> Governed agile processes to deliver an IoT-backed real-time dashboard.</p>
                         </div>
                     </div>
-                    <div class="project-card reveal">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1559139225-4210069976cb?q=80&w=2070&auto=format&fit=crop" alt="Hindustan Shipyard Limited">
+
+                    <div class="project-matrix-card glass-panel interactive reveal">
+                        <div class="proj-img">
+                            <img src="https://images.unsplash.com/photo-1559139225-4210069976cb?q=80&w=2070&auto=format&fit=crop" alt="Hindustan Shipyard">
                         </div>
-                        <div class="project-info">
+                        <div class="proj-content">
                             <h3>Hindustan Shipyard Limited</h3>
-                            <p>Development of multiple enterprise modules and a centralized dashboard for naval logistics and maintenance oversight in Visakhapatnam.</p>
-                            <span class="project-tag">Data Dashboard & BA</span>
+                            <div class="role-tags">
+                                <span class="r-tag r-da">Data Analysis</span>
+                                <span class="r-tag r-ba">BA</span>
+                            </div>
+                            <p><strong>Problem:</strong> Inefficient naval logistics oversight.<br>
+                            <strong>Solution:</strong> Centralized dashboard development resolving multi-department tracking.</p>
                         </div>
                     </div>
-                    <div class="project-card reveal">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop" alt="Indian Institute of Petroleum and Energy">
+
+                    <div class="project-matrix-card glass-panel interactive reveal">
+                        <div class="proj-img">
+                            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=2070&auto=format&fit=crop" alt="IIPE">
                         </div>
-                        <div class="project-info">
+                        <div class="proj-content">
                             <h3>Indian Institute of Petroleum and Energy</h3>
-                            <p>Modernizing the academic portal for the IIPE, focusing on UX, accessibility, and user-centric design.</p>
-                            <span class="project-tag">UI/UX Strategy</span>
-                        </div>
-                    </div>
-                    <div class="project-card reveal">
-                        <div class="project-img">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop" alt="Sweya Website">
-                        </div>
-                        <div class="project-info">
-                            <h3>Sweya Corp. Portal</h3>
-                            <p>Corporate digital overhaul, integrating service catalogs and client lead generation modules.</p>
-                            <span class="project-tag">Full-Cycle BA</span>
+                            <div class="role-tags">
+                                <span class="r-tag r-ba">BA</span>
+                            </div>
+                            <p><strong>Problem:</strong> Outdated academic portal UX.<br>
+                            <strong>Solution:</strong> Strategy creation and user-centric portal modernization planning.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <!-- CONTACT SECTION -->
-        <section id="contact" class="section section-alt">
-            <div class="container contact-container">
-                <div class="contact-info">
-                    <h2>Let's Connect</h2>
-                    <p>Interested in collaborating or discussing a project? I'm always open to new opportunities.</p>
-                    <div class="contact-methods">
-                        <div class="contact-box">
-                            <i class="fas fa-envelope"></i>
-                            <span>gchandan2607@gmail.com</span>
+        <!-- IMPACT METRICS -->
+        <section class="metrics-section">
+            <div class="container reveal">
+                <div class="metrics-grid">
+                    <div class="metric-card glass-panel neon-border">
+                        <i class="fas fa-spider text-qa"></i>
+                        <h2 class="counter" data-target="1520">0</h2>
+                        <p>Bugs Resolved</p>
+                    </div>
+                    <div class="metric-card glass-panel neon-border">
+                        <i class="fas fa-handshake text-cs"></i>
+                        <h2 class="counter" data-target="85">0</h2>
+                        <p>Clients Supported</p>
+                    </div>
+                    <div class="metric-card glass-panel neon-border">
+                        <i class="fas fa-drafting-compass text-ba"></i>
+                        <h2 class="counter" data-target="32">0</h2>
+                        <p>Projects Delivered</p>
+                    </div>
+                    <div class="metric-card glass-panel neon-border">
+                        <i class="fas fa-chart-line text-da"></i>
+                        <h2 class="counter" data-target="210">0</h2>
+                        <p>Reports Published</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT INTERFACE -->
+        <section id="contact" class="workspace-section">
+            <div class="container contact-interface reveal">
+                <div class="glass-panel contact-panel">
+                    <div class="contact-header">
+                        <h2 class="glitch-title">Establish Connection</h2>
+                        <p>Open for opportunities across BA, QA, Data, and CS disciplines.</p>
+                    </div>
+                    <form id="terminal-contact-form" class="dark-form">
+                        <div class="form-grid">
+                            <div class="input-wrapper">
+                                <label>Name / ID</label>
+                                <input type="text" placeholder="Enter identification" required>
+                            </div>
+                            <div class="input-wrapper">
+                                <label>Comm Link (Email)</label>
+                                <input type="email" placeholder="email@server.com" required>
+                            </div>
                         </div>
-                        <div class="contact-box">
-                            <i class="fas fa-phone"></i>
-                            <span>+91 8142535738</span>
+                        <div class="input-wrapper full-width">
+                            <label>Payload (Message)</label>
+                            <textarea placeholder="Initialize transmission..." rows="5" required></textarea>
                         </div>
-                        <div class="social-links">
+                        <button type="submit" class="btn-primary form-btn"><i class="fas fa-paper-plane"></i> Transmit</button>
+                    </form>
+                    <div class="contact-methods-dark grid-3-col">
+                        <a href="mailto:gchandan2607@gmail.com"><i class="fas fa-envelope"></i> gchandan2607@gmail.com</a>
+                        <span><i class="fas fa-phone"></i> +91 8142535738</span>
+                        <div class="social-glass">
                             <a href="#"><i class="fab fa-linkedin"></i></a>
                             <a href="#"><i class="fab fa-github"></i></a>
                         </div>
                     </div>
                 </div>
-                <div class="contact-form glass">
-                    <form id="pro-contact-form">
-                        <div class="form-group">
-                            <input type="text" placeholder="Full Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Email Address" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary wide">Send Message</button>
-                    </form>
-                </div>
             </div>
         </section>
+
     </main>
 
     <footer>
-        <div class="container">
-            <p>&copy; 2026 Gunturu Chandan. All rights reserved.</p>
+        <div class="container text-center">
+            <p>&copy; 2026 Gunturu Chandan. System Log Offline.</p>
         </div>
     </footer>
 
