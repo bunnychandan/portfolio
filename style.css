@@ -1,7 +1,9 @@
 :root {
-    --bg-dark: #0f172a; /* Deep Navy */
-    --bg-alt: #1e293b; 
-    --accent-primary: #38bdf8; /* Sapphire Blue */
+    --bg-dark: #0f172a;
+    /* Deep Navy */
+    --bg-alt: #1e293b;
+    --accent-primary: #38bdf8;
+    /* Sapphire Blue */
     --accent-secondary: #0ea5e9;
     --text-primary: #f8fafc;
     --text-secondary: #94a3b8;
@@ -20,7 +22,8 @@
 
 html {
     scroll-behavior: smooth;
-    scroll-padding-top: 80px; /* Offset for fixed header */
+    scroll-padding-top: 80px;
+    /* Offset for fixed header */
 }
 
 body {
@@ -31,7 +34,10 @@ body {
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4 {
+h1,
+h2,
+h3,
+h4 {
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
 }
@@ -39,7 +45,8 @@ h1, h2, h3, h4 {
 .container {
     max-width: var(--container-max);
     margin: 0 auto;
-    padding: 0 5%; /* Fluid side padding */
+    padding: 0 5%;
+    /* Fluid side padding */
 }
 
 /* NAVBAR */
@@ -70,11 +77,13 @@ nav {
     font-size: 1.5rem;
     letter-spacing: 2px;
     color: #fff;
-    z-index: 1001; /* Above mobile menu */
+    z-index: 1001;
+    /* Above mobile menu */
 }
 
 .mobile-toggle {
-    display: none; /* Hidden on desktop */
+    display: none;
+    /* Hidden on desktop */
 }
 
 .nav-links {
@@ -99,7 +108,7 @@ nav {
 .btn-primary {
     padding: 0.8rem 1.8rem;
     background: var(--accent-primary);
-    color: #fff;
+    color: #fff !important;
     border-radius: 50px;
     font-weight: 600;
     text-decoration: none;
@@ -134,7 +143,7 @@ nav {
     display: flex;
     align-items: center;
     background: radial-gradient(circle at 10% 20%, rgba(56, 189, 248, 0.05), transparent 40%),
-                radial-gradient(circle at 90% 80%, rgba(14, 165, 233, 0.05), transparent 40%);
+        radial-gradient(circle at 90% 80%, rgba(14, 165, 233, 0.05), transparent 40%);
 }
 
 .hero-text {
@@ -155,7 +164,8 @@ nav {
 }
 
 .hero-text h1 {
-    font-size: clamp(2.5rem, 8vw, 4rem); /* Fluid typography */
+    font-size: clamp(2.5rem, 8vw, 4rem);
+    /* Fluid typography */
     line-height: 1.1;
     margin-bottom: 1.5rem;
     word-break: break-word;
@@ -230,7 +240,8 @@ nav {
 /* EXPERTISE GRID */
 .expertise-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* Narrower min for small phones */
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    /* Narrower min for small phones */
     gap: 2rem;
 }
 
@@ -344,7 +355,8 @@ nav {
 /* PROJECTS GRID */
 .project-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); /* Better fit for small phones */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    /* Better fit for small phones */
     gap: 2rem;
 }
 
@@ -462,7 +474,7 @@ nav {
     margin-bottom: 1.5rem;
 }
 
-.form-group input, 
+.form-group input,
 .form-group textarea {
     width: 100%;
     padding: 1.2rem;
@@ -475,7 +487,7 @@ nav {
     transition: var(--transition);
 }
 
-.form-group input:focus, 
+.form-group input:focus,
 .form-group textarea:focus {
     border-color: var(--accent-primary);
 }
@@ -511,10 +523,19 @@ footer p {
 }
 
 @media (max-width: 900px) {
-    .container { padding: 0 1.5rem; }
-    .hero-text h1 { font-size: clamp(2.2rem, 10vw, 3rem); }
-    .project-grid, .contact-container { grid-template-columns: 1fr; }
-    
+    .container {
+        padding: 0 1.5rem;
+    }
+
+    .hero-text h1 {
+        font-size: clamp(2.2rem, 10vw, 3rem);
+    }
+
+    .project-grid,
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
     .mobile-toggle {
         display: block;
         font-size: 1.5rem;
@@ -522,8 +543,9 @@ footer p {
         cursor: pointer;
         z-index: 1001;
     }
-    .nav-links { 
-        display: none; 
+
+    .nav-links {
+        display: none;
         position: fixed;
         top: 0;
         left: 0;
@@ -552,5 +574,7 @@ footer p {
         font-size: 1.2rem;
     }
 
-    .contact-form { padding: 2.5rem 1.5rem; }
+    .contact-form {
+        padding: 2.5rem 1.5rem;
+    }
 }
